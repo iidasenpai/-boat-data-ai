@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "as_of": "2026-12-18T20:28:45.537364+00:00",
+  "as_of": "2026-12-19T02:00:12.285958+00:00",
   "race_count": 144,
   "active_venues": 12,
   "venues": [
@@ -125,8 +125,117 @@
       "status": "出走表あり"
     }
   ],
-  "issue_count": 0,
-  "issues": [],
+  "issue_count": 27,
+  "issues": [
+    {
+      "race_id": "202612190201",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612190501",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612190502",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612190901",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612190902",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191001",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191002",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191003",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191004",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191005",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191301",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191302",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191401",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191402",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191403",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191404",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191405",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191406",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191601",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191701",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612191702",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612192101",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612192102",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612192103",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612192104",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612192105",
+      "code": "ODDS_INCOMPLETE"
+    },
+    {
+      "race_id": "202612192106",
+      "code": "ODDS_INCOMPLETE"
+    }
+  ],
   "races": [
     {
       "race_id": "202612190201",
@@ -135,13 +244,15 @@
       "title": "予選",
       "deadline": "2026-12-19 10:45:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612190202",
@@ -315,13 +426,15 @@
       "title": "一般",
       "deadline": "2026-12-19 10:20:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612190502",
@@ -330,13 +443,15 @@
       "title": "一般",
       "deadline": "2026-12-19 10:48:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612190503",
@@ -675,13 +790,15 @@
       "title": "ツッキーレース",
       "deadline": "2026-12-19 10:28:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612190902",
@@ -690,13 +807,15 @@
       "title": "予選",
       "deadline": "2026-12-19 10:56:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612190903",
@@ -855,13 +974,15 @@
       "title": "みくにあさイチ",
       "deadline": "2026-12-19 08:51:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191002",
@@ -870,13 +991,15 @@
       "title": "みくにあさガチ",
       "deadline": "2026-12-19 09:17:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191003",
@@ -885,13 +1008,15 @@
       "title": "みくにあさズバ",
       "deadline": "2026-12-19 09:43:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191004",
@@ -900,13 +1025,15 @@
       "title": "みくにあさ推し",
       "deadline": "2026-12-19 10:09:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191005",
@@ -915,13 +1042,15 @@
       "title": "一般",
       "deadline": "2026-12-19 10:38:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191006",
@@ -930,7 +1059,7 @@
       "title": "一般",
       "deadline": "2026-12-19 11:09:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
@@ -1035,13 +1164,15 @@
       "title": "朝からセンプル",
       "deadline": "2026-12-19 10:35:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191302",
@@ -1050,13 +1181,15 @@
       "title": "予選",
       "deadline": "2026-12-19 10:59:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191303",
@@ -1215,13 +1348,15 @@
       "title": "一般",
       "deadline": "2026-12-19 08:35:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191402",
@@ -1230,13 +1365,15 @@
       "title": "一般",
       "deadline": "2026-12-19 09:01:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191403",
@@ -1245,13 +1382,15 @@
       "title": "一般",
       "deadline": "2026-12-19 09:27:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191404",
@@ -1260,13 +1399,15 @@
       "title": "一般",
       "deadline": "2026-12-19 09:53:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191405",
@@ -1275,13 +1416,15 @@
       "title": "一般",
       "deadline": "2026-12-19 10:22:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191406",
@@ -1290,13 +1433,15 @@
       "title": "一般",
       "deadline": "2026-12-19 10:52:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191407",
@@ -1395,13 +1540,15 @@
       "title": "朝得ガァ〜コ戦",
       "deadline": "2026-12-19 10:44:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191602",
@@ -1575,13 +1722,15 @@
       "title": "ファーストB",
       "deadline": "2026-12-19 10:18:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191702",
@@ -1590,13 +1739,15 @@
       "title": "一般戦",
       "deadline": "2026-12-19 10:42:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612191703",
@@ -1935,13 +2086,15 @@
       "title": "サンライズV戦",
       "deadline": "2026-12-19 08:43:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612192102",
@@ -1950,13 +2103,15 @@
       "title": "サンライズW戦",
       "deadline": "2026-12-19 09:09:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612192103",
@@ -1965,13 +2120,15 @@
       "title": "サンライズX戦",
       "deadline": "2026-12-19 09:35:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612192104",
@@ -1980,13 +2137,15 @@
       "title": "サンライズY戦",
       "deadline": "2026-12-19 10:01:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612192105",
@@ -1995,13 +2154,15 @@
       "title": "サンライズZ戦",
       "deadline": "2026-12-19 10:31:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
-      "result": false,
+      "result": true,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612192106",
@@ -2010,13 +2171,15 @@
       "title": "予選",
       "deadline": "2026-12-19 11:02:00",
       "entries": 6,
-      "preview": 0,
+      "preview": 6,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": []
+      "issues": [
+        "ODDS_INCOMPLETE"
+      ]
     },
     {
       "race_id": "202612192107",
@@ -2293,112 +2456,112 @@
     {
       "source": "payouts",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.734915+00:00",
+      "observed_at": "2026-12-19T01:59:06.762460+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "realtime",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.719056+00:00",
+      "observed_at": "2026-12-19T01:59:06.718905+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "od3",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.727512+00:00",
+      "observed_at": "2026-12-19T01:59:06.710774+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "tokuten_hayami",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.709680+00:00",
+      "observed_at": "2026-12-19T01:59:06.703849+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "original_exhibition",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.648360+00:00",
+      "observed_at": "2026-12-19T01:59:06.615371+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "sui",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.645032+00:00",
+      "observed_at": "2026-12-19T01:59:06.631211+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "stt",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.638140+00:00",
+      "observed_at": "2026-12-19T01:59:06.674481+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "tkz",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.634524+00:00",
+      "observed_at": "2026-12-19T01:59:06.604737+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "motor_history",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.548825+00:00",
+      "observed_at": "2026-12-19T01:59:06.621469+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "motor_stats",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.555244+00:00",
+      "observed_at": "2026-12-19T01:59:06.601473+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "recent_local",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.544145+00:00",
+      "observed_at": "2026-12-19T01:59:06.598823+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "recent_national",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.558285+00:00",
+      "observed_at": "2026-12-19T01:59:06.532132+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "waku10",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.459049+00:00",
+      "observed_at": "2026-12-19T01:59:06.451183+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "race_cards",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.456089+00:00",
+      "observed_at": "2026-12-19T01:59:06.509937+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "title",
       "status": 404,
-      "observed_at": "2026-12-18T20:27:31.456787+00:00",
+      "observed_at": "2026-12-19T01:59:06.507885+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "openapi",
       "status": 200,
-      "observed_at": "2026-12-18T20:27:31.442721+00:00",
+      "observed_at": "2026-12-19T01:59:06.585932+00:00",
       "error": null,
       "normalized": 1
     }
