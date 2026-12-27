@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-27",
-  "as_of": "2026-12-27T09:22:42.130965+00:00",
-  "race_count": 192,
-  "active_venues": 16,
+  "day": "2026-12-28",
+  "as_of": "2026-12-27T16:27:11.157485+00:00",
+  "race_count": 180,
+  "active_venues": 15,
   "venues": [
     {
       "code": "01",
@@ -42,7 +42,7 @@
     {
       "code": "08",
       "name": "常滑",
-      "status": "出走表あり"
+      "status": "開催未確認（非開催とは断定しない）"
     },
     {
       "code": "09",
@@ -67,22 +67,22 @@
     {
       "code": "13",
       "name": "尼崎",
-      "status": "出走表あり"
+      "status": "開催未確認（非開催とは断定しない）"
     },
     {
       "code": "14",
       "name": "鳴門",
-      "status": "開催未確認（非開催とは断定しない）"
+      "status": "出走表あり"
     },
     {
       "code": "15",
       "name": "丸亀",
-      "status": "出走表あり"
+      "status": "開催未確認（非開催とは断定しない）"
     },
     {
       "code": "16",
       "name": "児島",
-      "status": "開催未確認（非開催とは断定しない）"
+      "status": "出走表あり"
     },
     {
       "code": "17",
@@ -125,807 +125,120 @@
       "status": "出走表あり"
     }
   ],
-  "issue_count": 168,
-  "issues": [
-    {
-      "race_id": "202612270101",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270102",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270103",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270104",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270105",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270106",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270107",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270201",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270202",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270203",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270204",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270205",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270206",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270207",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270208",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270209",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270210",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270211",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270212",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270301",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270302",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270303",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270304",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270305",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270306",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270307",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270308",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270309",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270310",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270311",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270312",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270401",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270402",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270403",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270404",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270405",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270406",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270407",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270408",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270409",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270410",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270411",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270412",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270501",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270502",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270503",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270504",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270505",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270506",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270507",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270508",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270509",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270510",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270511",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270512",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270701",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270702",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270703",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270704",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270705",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270706",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270707",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270708",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270801",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270802",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270803",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270804",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270805",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270806",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270807",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270808",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270809",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270810",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270811",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612270812",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271001",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271002",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271003",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271004",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271005",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271006",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271007",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271008",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271009",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271010",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271011",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271012",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271201",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271202",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271203",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271204",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271205",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271206",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271207",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271208",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271209",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271210",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271211",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271212",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271301",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271302",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271303",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271304",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271305",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271306",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271307",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271308",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271309",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271310",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271311",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271312",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271501",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271502",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271503",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271504",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271505",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271506",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271507",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271701",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271702",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271703",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271704",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271705",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271706",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271707",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271708",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271709",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271710",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271711",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271712",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271801",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271802",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271803",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271804",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271805",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271806",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271807",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271808",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271809",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271810",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271811",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612271812",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272001",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272002",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272003",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272004",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272005",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272006",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272007",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272201",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272202",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272203",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272204",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272205",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272206",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272207",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272208",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272209",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272210",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272211",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272212",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272401",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272402",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272403",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272404",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272405",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272406",
-      "code": "ODDS_INCOMPLETE"
-    },
-    {
-      "race_id": "202612272407",
-      "code": "ODDS_INCOMPLETE"
-    }
-  ],
+  "issue_count": 0,
+  "issues": [],
   "races": [
     {
-      "race_id": "202612270101",
+      "race_id": "202612280101",
       "venue": "桐生",
       "number": 1,
       "title": "予選",
-      "deadline": "2026-12-27 15:25:00",
+      "deadline": "2026-12-28 15:20:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270102",
+      "race_id": "202612280102",
       "venue": "桐生",
       "number": 2,
       "title": "予選",
-      "deadline": "2026-12-27 15:48:00",
+      "deadline": "2026-12-28 15:47:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270103",
+      "race_id": "202612280103",
       "venue": "桐生",
       "number": 3,
       "title": "予選",
-      "deadline": "2026-12-27 16:15:00",
+      "deadline": "2026-12-28 16:13:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270104",
+      "race_id": "202612280104",
       "venue": "桐生",
       "number": 4,
       "title": "予選",
-      "deadline": "2026-12-27 16:45:00",
+      "deadline": "2026-12-28 16:41:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270105",
+      "race_id": "202612280105",
       "venue": "桐生",
       "number": 5,
       "title": "予選",
-      "deadline": "2026-12-27 17:11:00",
+      "deadline": "2026-12-28 17:08:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270106",
+      "race_id": "202612280106",
       "venue": "桐生",
       "number": 6,
       "title": "ドラドキ目玉",
-      "deadline": "2026-12-27 17:37:00",
+      "deadline": "2026-12-28 17:37:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270107",
+      "race_id": "202612280107",
       "venue": "桐生",
       "number": 7,
       "title": "ドラドキ3",
-      "deadline": "2026-12-27 18:04:00",
+      "deadline": "2026-12-28 18:04:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270108",
+      "race_id": "202612280108",
       "venue": "桐生",
       "number": 8,
       "title": "ドラドキ5",
-      "deadline": "2026-12-27 18:34:00",
+      "deadline": "2026-12-28 18:32:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -936,11 +249,11 @@
       "issues": []
     },
     {
-      "race_id": "202612270109",
+      "race_id": "202612280109",
       "venue": "桐生",
       "number": 9,
       "title": "予選特賞",
-      "deadline": "2026-12-27 19:04:00",
+      "deadline": "2026-12-28 19:02:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -951,11 +264,11 @@
       "issues": []
     },
     {
-      "race_id": "202612270110",
+      "race_id": "202612280110",
       "venue": "桐生",
       "number": 10,
       "title": "予選特賞",
-      "deadline": "2026-12-27 19:35:00",
+      "deadline": "2026-12-28 19:32:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -966,11 +279,11 @@
       "issues": []
     },
     {
-      "race_id": "202612270111",
+      "race_id": "202612280111",
       "venue": "桐生",
       "number": 11,
       "title": "予選特選",
-      "deadline": "2026-12-27 20:07:00",
+      "deadline": "2026-12-28 20:04:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -981,11 +294,11 @@
       "issues": []
     },
     {
-      "race_id": "202612270112",
+      "race_id": "202612280112",
       "venue": "桐生",
       "number": 12,
-      "title": "桐生ドリーム戦",
-      "deadline": "2026-12-27 20:38:00",
+      "title": "桐生特選",
+      "deadline": "2026-12-28 20:35:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -996,965 +309,851 @@
       "issues": []
     },
     {
-      "race_id": "202612270201",
+      "race_id": "202612280201",
       "venue": "戸田",
       "number": 1,
       "title": "予選",
-      "deadline": "2026-12-27 10:45:00",
+      "deadline": "2026-12-28 10:45:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270202",
+      "race_id": "202612280202",
       "venue": "戸田",
       "number": 2,
       "title": "予選",
-      "deadline": "2026-12-27 11:12:00",
+      "deadline": "2026-12-28 11:12:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270203",
+      "race_id": "202612280203",
       "venue": "戸田",
       "number": 3,
       "title": "予選",
-      "deadline": "2026-12-27 11:39:00",
+      "deadline": "2026-12-28 11:39:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270204",
+      "race_id": "202612280204",
       "venue": "戸田",
       "number": 4,
       "title": "予選",
-      "deadline": "2026-12-27 12:06:00",
+      "deadline": "2026-12-28 12:06:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270205",
+      "race_id": "202612280205",
       "venue": "戸田",
       "number": 5,
       "title": "ウインウイン5",
-      "deadline": "2026-12-27 12:33:00",
+      "deadline": "2026-12-28 12:33:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270206",
+      "race_id": "202612280206",
       "venue": "戸田",
       "number": 6,
       "title": "予選",
-      "deadline": "2026-12-27 13:00:00",
+      "deadline": "2026-12-28 13:00:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270207",
+      "race_id": "202612280207",
       "venue": "戸田",
       "number": 7,
       "title": "ウインウイン7",
-      "deadline": "2026-12-27 13:27:00",
+      "deadline": "2026-12-28 13:27:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270208",
+      "race_id": "202612280208",
       "venue": "戸田",
       "number": 8,
       "title": "予選",
-      "deadline": "2026-12-27 13:55:00",
+      "deadline": "2026-12-28 13:55:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270209",
+      "race_id": "202612280209",
       "venue": "戸田",
       "number": 9,
       "title": "戸田特賞",
-      "deadline": "2026-12-27 14:23:00",
+      "deadline": "2026-12-28 14:23:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270210",
+      "race_id": "202612280210",
       "venue": "戸田",
       "number": 10,
       "title": "戸田特賞",
-      "deadline": "2026-12-27 14:52:00",
+      "deadline": "2026-12-28 14:52:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270211",
+      "race_id": "202612280211",
       "venue": "戸田",
       "number": 11,
-      "title": "記者選抜戦",
-      "deadline": "2026-12-27 15:23:00",
+      "title": "戸田特選",
+      "deadline": "2026-12-28 15:23:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270212",
+      "race_id": "202612280212",
       "venue": "戸田",
       "number": 12,
-      "title": "戸田選抜戦",
-      "deadline": "2026-12-27 15:55:00",
+      "title": "記者選抜戦",
+      "deadline": "2026-12-28 15:55:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270301",
+      "race_id": "202612280301",
       "venue": "江戸川",
       "number": 1,
       "title": "予選",
-      "deadline": "2026-12-27 10:59:00",
+      "deadline": "2026-12-28 10:59:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270302",
+      "race_id": "202612280302",
       "venue": "江戸川",
       "number": 2,
       "title": "予選",
-      "deadline": "2026-12-27 11:30:00",
+      "deadline": "2026-12-28 11:25:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270303",
+      "race_id": "202612280303",
       "venue": "江戸川",
       "number": 3,
       "title": "予選",
-      "deadline": "2026-12-27 11:56:00",
+      "deadline": "2026-12-28 11:51:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270304",
+      "race_id": "202612280304",
       "venue": "江戸川",
       "number": 4,
       "title": "予選",
-      "deadline": "2026-12-27 12:21:00",
+      "deadline": "2026-12-28 12:17:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270305",
+      "race_id": "202612280305",
       "venue": "江戸川",
       "number": 5,
       "title": "予選",
-      "deadline": "2026-12-27 12:46:00",
+      "deadline": "2026-12-28 12:43:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270306",
+      "race_id": "202612280306",
       "venue": "江戸川",
       "number": 6,
       "title": "予選",
-      "deadline": "2026-12-27 13:11:00",
+      "deadline": "2026-12-28 13:09:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270307",
+      "race_id": "202612280307",
       "venue": "江戸川",
       "number": 7,
       "title": "予選",
-      "deadline": "2026-12-27 13:36:00",
+      "deadline": "2026-12-28 13:35:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270308",
+      "race_id": "202612280308",
       "venue": "江戸川",
       "number": 8,
       "title": "予選",
-      "deadline": "2026-12-27 14:02:00",
+      "deadline": "2026-12-28 14:02:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270309",
+      "race_id": "202612280309",
       "venue": "江戸川",
       "number": 9,
       "title": "予選特賞",
-      "deadline": "2026-12-27 14:30:00",
+      "deadline": "2026-12-28 14:30:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270310",
+      "race_id": "202612280310",
       "venue": "江戸川",
       "number": 10,
       "title": "予選特賞",
-      "deadline": "2026-12-27 14:59:00",
+      "deadline": "2026-12-28 14:59:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270311",
+      "race_id": "202612280311",
       "venue": "江戸川",
       "number": 11,
       "title": "予選特選",
-      "deadline": "2026-12-27 15:29:00",
+      "deadline": "2026-12-28 15:29:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270312",
+      "race_id": "202612280312",
       "venue": "江戸川",
       "number": 12,
       "title": "記者選抜戦",
-      "deadline": "2026-12-27 16:00:00",
+      "deadline": "2026-12-28 16:00:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270401",
+      "race_id": "202612280401",
       "venue": "平和島",
       "number": 1,
       "title": "予選",
-      "deadline": "2026-12-27 10:51:00",
+      "deadline": "2026-12-28 10:51:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270402",
+      "race_id": "202612280402",
       "venue": "平和島",
       "number": 2,
       "title": "予選",
-      "deadline": "2026-12-27 11:18:00",
+      "deadline": "2026-12-28 11:18:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270403",
+      "race_id": "202612280403",
       "venue": "平和島",
       "number": 3,
       "title": "予選",
-      "deadline": "2026-12-27 11:45:00",
+      "deadline": "2026-12-28 11:46:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270404",
+      "race_id": "202612280404",
       "venue": "平和島",
       "number": 4,
       "title": "予選",
-      "deadline": "2026-12-27 12:12:00",
+      "deadline": "2026-12-28 12:13:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270405",
+      "race_id": "202612280405",
       "venue": "平和島",
       "number": 5,
       "title": "東京ベイランチ",
-      "deadline": "2026-12-27 12:40:00",
+      "deadline": "2026-12-28 12:40:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270406",
+      "race_id": "202612280406",
       "venue": "平和島",
       "number": 6,
       "title": "予選",
-      "deadline": "2026-12-27 13:07:00",
+      "deadline": "2026-12-28 13:07:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270407",
+      "race_id": "202612280407",
       "venue": "平和島",
       "number": 7,
       "title": "予選",
-      "deadline": "2026-12-27 13:37:00",
+      "deadline": "2026-12-28 13:35:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270408",
+      "race_id": "202612280408",
       "venue": "平和島",
       "number": 8,
       "title": "ベイブレイク",
-      "deadline": "2026-12-27 14:04:00",
+      "deadline": "2026-12-28 14:04:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270409",
+      "race_id": "202612280409",
       "venue": "平和島",
       "number": 9,
       "title": "予選特賞",
-      "deadline": "2026-12-27 14:33:00",
+      "deadline": "2026-12-28 14:32:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270410",
+      "race_id": "202612280410",
       "venue": "平和島",
       "number": 10,
       "title": "予選特賞",
-      "deadline": "2026-12-27 15:03:00",
+      "deadline": "2026-12-28 15:03:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270411",
+      "race_id": "202612280411",
       "venue": "平和島",
       "number": 11,
       "title": "予選特選",
-      "deadline": "2026-12-27 15:34:00",
+      "deadline": "2026-12-28 15:34:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270412",
+      "race_id": "202612280412",
       "venue": "平和島",
       "number": 12,
       "title": "記者選抜",
-      "deadline": "2026-12-27 16:06:00",
+      "deadline": "2026-12-28 16:06:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270501",
+      "race_id": "202612280501",
       "venue": "多摩川",
       "number": 1,
       "title": "予選",
-      "deadline": "2026-12-27 10:30:00",
+      "deadline": "2026-12-28 10:31:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270502",
+      "race_id": "202612280502",
       "venue": "多摩川",
       "number": 2,
       "title": "予選",
-      "deadline": "2026-12-27 10:57:00",
+      "deadline": "2026-12-28 10:57:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270503",
+      "race_id": "202612280503",
       "venue": "多摩川",
       "number": 3,
       "title": "予選",
-      "deadline": "2026-12-27 11:24:00",
+      "deadline": "2026-12-28 11:23:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270504",
+      "race_id": "202612280504",
       "venue": "多摩川",
       "number": 4,
       "title": "予選",
-      "deadline": "2026-12-27 11:52:00",
+      "deadline": "2026-12-28 11:55:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270505",
+      "race_id": "202612280505",
       "venue": "多摩川",
       "number": 5,
       "title": "予選",
-      "deadline": "2026-12-27 12:23:00",
+      "deadline": "2026-12-28 12:22:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270506",
+      "race_id": "202612280506",
       "venue": "多摩川",
       "number": 6,
       "title": "予選",
-      "deadline": "2026-12-27 12:49:00",
+      "deadline": "2026-12-28 12:48:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270507",
+      "race_id": "202612280507",
       "venue": "多摩川",
       "number": 7,
       "title": "予選",
-      "deadline": "2026-12-27 13:16:00",
+      "deadline": "2026-12-28 13:15:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270508",
+      "race_id": "202612280508",
       "venue": "多摩川",
       "number": 8,
       "title": "予選",
-      "deadline": "2026-12-27 13:41:00",
+      "deadline": "2026-12-28 13:41:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270509",
+      "race_id": "202612280509",
       "venue": "多摩川",
       "number": 9,
       "title": "予選特賞",
-      "deadline": "2026-12-27 14:10:00",
+      "deadline": "2026-12-28 14:10:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270510",
+      "race_id": "202612280510",
       "venue": "多摩川",
       "number": 10,
       "title": "予選特賞",
-      "deadline": "2026-12-27 14:37:00",
+      "deadline": "2026-12-28 14:40:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270511",
+      "race_id": "202612280511",
       "venue": "多摩川",
       "number": 11,
       "title": "予選特選",
-      "deadline": "2026-12-27 15:10:00",
+      "deadline": "2026-12-28 15:11:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270512",
+      "race_id": "202612280512",
       "venue": "多摩川",
       "number": 12,
       "title": "記者選抜戦",
-      "deadline": "2026-12-27 15:45:00",
+      "deadline": "2026-12-28 15:45:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270701",
+      "race_id": "202612280701",
       "venue": "蒲郡",
       "number": 1,
-      "title": "予選",
-      "deadline": "2026-12-27 15:18:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 15:18:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270702",
+      "race_id": "202612280702",
       "venue": "蒲郡",
       "number": 2,
-      "title": "予選",
-      "deadline": "2026-12-27 15:43:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 15:43:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270703",
+      "race_id": "202612280703",
       "venue": "蒲郡",
       "number": 3,
-      "title": "予選",
-      "deadline": "2026-12-27 16:09:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 16:08:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270704",
+      "race_id": "202612280704",
       "venue": "蒲郡",
       "number": 4,
-      "title": "予選",
-      "deadline": "2026-12-27 16:35:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 16:35:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270705",
+      "race_id": "202612280705",
       "venue": "蒲郡",
       "number": 5,
-      "title": "予選",
-      "deadline": "2026-12-27 17:01:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 17:01:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270706",
+      "race_id": "202612280706",
       "venue": "蒲郡",
       "number": 6,
-      "title": "予選",
-      "deadline": "2026-12-27 17:27:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 17:29:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270707",
+      "race_id": "202612280707",
       "venue": "蒲郡",
       "number": 7,
-      "title": "予選",
-      "deadline": "2026-12-27 17:52:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 17:57:00",
       "entries": 6,
-      "preview": 5,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
-      "absent_lanes": [
-        4
-      ],
-      "eligible_combinations": 60,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "absent_lanes": [],
+      "eligible_combinations": 120,
+      "issues": []
     },
     {
-      "race_id": "202612270708",
+      "race_id": "202612280708",
       "venue": "蒲郡",
       "number": 8,
-      "title": "予選",
-      "deadline": "2026-12-27 18:22:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 18:25:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612270709",
+      "race_id": "202612280709",
       "venue": "蒲郡",
       "number": 9,
-      "title": "予選特賞",
-      "deadline": "2026-12-27 18:52:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 18:54:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -1965,11 +1164,11 @@
       "issues": []
     },
     {
-      "race_id": "202612270710",
+      "race_id": "202612280710",
       "venue": "蒲郡",
       "number": 10,
-      "title": "一般特賞",
-      "deadline": "2026-12-27 19:23:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 19:24:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -1980,11 +1179,11 @@
       "issues": []
     },
     {
-      "race_id": "202612270711",
+      "race_id": "202612280711",
       "venue": "蒲郡",
       "number": 11,
-      "title": "一般特選",
-      "deadline": "2026-12-27 19:56:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 19:57:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -1995,11 +1194,11 @@
       "issues": []
     },
     {
-      "race_id": "202612270712",
+      "race_id": "202612280712",
       "venue": "蒲郡",
       "number": 12,
-      "title": "一般記者特選",
-      "deadline": "2026-12-27 20:30:00",
+      "title": "一般戦",
+      "deadline": "2026-12-28 20:30:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -2010,948 +1209,658 @@
       "issues": []
     },
     {
-      "race_id": "202612270801",
-      "venue": "常滑",
-      "number": 1,
-      "title": "朝トコ小判R",
-      "deadline": "2026-12-27 10:19:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270802",
-      "venue": "常滑",
-      "number": 2,
-      "title": "一般",
-      "deadline": "2026-12-27 10:48:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270803",
-      "venue": "常滑",
-      "number": 3,
-      "title": "一般",
-      "deadline": "2026-12-27 11:16:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270804",
-      "venue": "常滑",
-      "number": 4,
-      "title": "一般",
-      "deadline": "2026-12-27 11:42:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270805",
-      "venue": "常滑",
-      "number": 5,
-      "title": "三A傑戦",
-      "deadline": "2026-12-27 12:12:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270806",
-      "venue": "常滑",
-      "number": 6,
-      "title": "昼トコ小判R",
-      "deadline": "2026-12-27 12:41:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270807",
-      "venue": "常滑",
-      "number": 7,
-      "title": "一般",
-      "deadline": "2026-12-27 13:11:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270808",
-      "venue": "常滑",
-      "number": 8,
-      "title": "一般",
-      "deadline": "2026-12-27 13:42:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270809",
-      "venue": "常滑",
-      "number": 9,
-      "title": "一般特選",
-      "deadline": "2026-12-27 14:08:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270810",
-      "venue": "常滑",
-      "number": 10,
-      "title": "選抜戦",
-      "deadline": "2026-12-27 14:42:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270811",
-      "venue": "常滑",
-      "number": 11,
-      "title": "選抜戦",
-      "deadline": "2026-12-27 15:08:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612270812",
-      "venue": "常滑",
-      "number": 12,
-      "title": "優勝戦",
-      "deadline": "2026-12-27 15:51:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612271001",
+      "race_id": "202612281001",
       "venue": "三国",
       "number": 1,
       "title": "みくにあさイチ",
-      "deadline": "2026-12-27 08:47:00",
+      "deadline": "2026-12-28 08:51:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271002",
+      "race_id": "202612281002",
       "venue": "三国",
       "number": 2,
       "title": "みくにあさガチ",
-      "deadline": "2026-12-27 09:13:00",
+      "deadline": "2026-12-28 09:17:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271003",
+      "race_id": "202612281003",
       "venue": "三国",
       "number": 3,
       "title": "みくにあさズバ",
-      "deadline": "2026-12-27 09:39:00",
+      "deadline": "2026-12-28 09:43:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271004",
+      "race_id": "202612281004",
       "venue": "三国",
       "number": 4,
       "title": "みくにあさ推し",
-      "deadline": "2026-12-27 10:05:00",
+      "deadline": "2026-12-28 10:09:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271005",
+      "race_id": "202612281005",
       "venue": "三国",
       "number": 5,
-      "title": "予選",
-      "deadline": "2026-12-27 10:33:00",
+      "title": "一般",
+      "deadline": "2026-12-28 10:39:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271006",
+      "race_id": "202612281006",
       "venue": "三国",
       "number": 6,
-      "title": "予選",
-      "deadline": "2026-12-27 11:05:00",
+      "title": "一般",
+      "deadline": "2026-12-28 11:09:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271007",
+      "race_id": "202612281007",
       "venue": "三国",
       "number": 7,
-      "title": "予選",
-      "deadline": "2026-12-27 11:36:00",
+      "title": "一般",
+      "deadline": "2026-12-28 11:37:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271008",
+      "race_id": "202612281008",
       "venue": "三国",
       "number": 8,
-      "title": "予選",
-      "deadline": "2026-12-27 12:08:00",
+      "title": "一般",
+      "deadline": "2026-12-28 12:10:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271009",
+      "race_id": "202612281009",
       "venue": "三国",
       "number": 9,
-      "title": "予選特賞",
-      "deadline": "2026-12-27 12:39:00",
+      "title": "一般",
+      "deadline": "2026-12-28 12:46:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271010",
+      "race_id": "202612281010",
       "venue": "三国",
       "number": 10,
-      "title": "予選特賞",
-      "deadline": "2026-12-27 13:13:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 13:18:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271011",
+      "race_id": "202612281011",
       "venue": "三国",
       "number": 11,
-      "title": "記者特選",
-      "deadline": "2026-12-27 13:47:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 13:51:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271012",
+      "race_id": "202612281012",
       "venue": "三国",
       "number": 12,
-      "title": "カニ坊選抜",
-      "deadline": "2026-12-27 14:28:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 14:28:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271201",
+      "race_id": "202612281201",
       "venue": "住之江",
       "number": 1,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 12:01:00",
+      "deadline": "2026-12-28 12:02:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271202",
+      "race_id": "202612281202",
       "venue": "住之江",
       "number": 2,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 12:28:00",
+      "deadline": "2026-12-28 12:30:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271203",
+      "race_id": "202612281203",
       "venue": "住之江",
       "number": 3,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 12:55:00",
+      "deadline": "2026-12-28 12:58:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271204",
+      "race_id": "202612281204",
       "venue": "住之江",
       "number": 4,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 13:22:00",
+      "deadline": "2026-12-28 13:26:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271205",
+      "race_id": "202612281205",
       "venue": "住之江",
       "number": 5,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 13:50:00",
+      "deadline": "2026-12-28 13:54:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271206",
+      "race_id": "202612281206",
       "venue": "住之江",
       "number": 6,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 14:18:00",
+      "deadline": "2026-12-28 14:23:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271207",
+      "race_id": "202612281207",
       "venue": "住之江",
       "number": 7,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 14:48:00",
+      "deadline": "2026-12-28 14:55:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271208",
+      "race_id": "202612281208",
       "venue": "住之江",
       "number": 8,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 15:20:00",
+      "deadline": "2026-12-28 15:27:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271209",
+      "race_id": "202612281209",
       "venue": "住之江",
       "number": 9,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 15:56:00",
+      "deadline": "2026-12-28 16:00:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271210",
+      "race_id": "202612281210",
       "venue": "住之江",
       "number": 10,
       "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 16:29:00",
+      "deadline": "2026-12-28 16:33:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271211",
+      "race_id": "202612281211",
       "venue": "住之江",
       "number": 11,
-      "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 17:04:00",
+      "title": "トライアル",
+      "deadline": "2026-12-28 17:06:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271212",
+      "race_id": "202612281212",
       "venue": "住之江",
       "number": 12,
-      "title": "シリーズ戦予選",
-      "deadline": "2026-12-27 17:40:00",
+      "title": "トライアル",
+      "deadline": "2026-12-28 17:40:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271301",
-      "venue": "尼崎",
+      "race_id": "202612281401",
+      "venue": "鳴門",
       "number": 1,
-      "title": "朝からセンプル",
-      "deadline": "2026-12-27 10:37:00",
+      "title": "とるならなると",
+      "deadline": "2026-12-28 08:35:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271302",
-      "venue": "尼崎",
+      "race_id": "202612281402",
+      "venue": "鳴門",
       "number": 2,
-      "title": "一般",
-      "deadline": "2026-12-27 11:03:00",
+      "title": "どーなるなると",
+      "deadline": "2026-12-28 09:01:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271303",
-      "venue": "尼崎",
+      "race_id": "202612281403",
+      "venue": "鳴門",
       "number": 3,
-      "title": "一般",
-      "deadline": "2026-12-27 11:27:00",
+      "title": "どきどきなると",
+      "deadline": "2026-12-28 09:27:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271304",
-      "venue": "尼崎",
+      "race_id": "202612281404",
+      "venue": "鳴門",
       "number": 4,
-      "title": "一般",
-      "deadline": "2026-12-27 11:57:00",
+      "title": "とにかくなると",
+      "deadline": "2026-12-28 09:53:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271305",
-      "venue": "尼崎",
+      "race_id": "202612281405",
+      "venue": "鳴門",
       "number": 5,
-      "title": "一般",
-      "deadline": "2026-12-27 12:24:00",
+      "title": "予選",
+      "deadline": "2026-12-28 10:23:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271306",
-      "venue": "尼崎",
+      "race_id": "202612281406",
+      "venue": "鳴門",
       "number": 6,
-      "title": "昼どきピンクル",
-      "deadline": "2026-12-27 12:51:00",
+      "title": "予選",
+      "deadline": "2026-12-28 10:54:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271307",
-      "venue": "尼崎",
+      "race_id": "202612281407",
+      "venue": "鳴門",
       "number": 7,
-      "title": "一般",
-      "deadline": "2026-12-27 13:20:00",
+      "title": "予選",
+      "deadline": "2026-12-28 11:21:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271308",
-      "venue": "尼崎",
+      "race_id": "202612281408",
+      "venue": "鳴門",
       "number": 8,
-      "title": "一般",
-      "deadline": "2026-12-27 14:06:00",
+      "title": "予選",
+      "deadline": "2026-12-28 11:56:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271309",
-      "venue": "尼崎",
+      "race_id": "202612281409",
+      "venue": "鳴門",
       "number": 9,
-      "title": "一般特選",
-      "deadline": "2026-12-27 14:35:00",
+      "title": "予選",
+      "deadline": "2026-12-28 12:25:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271310",
-      "venue": "尼崎",
+      "race_id": "202612281410",
+      "venue": "鳴門",
       "number": 10,
-      "title": "選抜戦",
-      "deadline": "2026-12-27 15:06:00",
+      "title": "なるちゃん特賞",
+      "deadline": "2026-12-28 12:54:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271311",
-      "venue": "尼崎",
+      "race_id": "202612281411",
+      "venue": "鳴門",
       "number": 11,
-      "title": "選抜戦",
-      "deadline": "2026-12-27 15:38:00",
+      "title": "特選",
+      "deadline": "2026-12-28 13:31:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271312",
-      "venue": "尼崎",
+      "race_id": "202612281412",
+      "venue": "鳴門",
       "number": 12,
-      "title": "優勝戦",
-      "deadline": "2026-12-27 16:03:00",
+      "title": "ドリーム戦",
+      "deadline": "2026-12-28 14:08:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271501",
-      "venue": "丸亀",
+      "race_id": "202612281601",
+      "venue": "児島",
       "number": 1,
-      "title": "一般",
-      "deadline": "2026-12-27 15:19:00",
+      "title": "予選",
+      "deadline": "2026-12-28 10:43:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271502",
-      "venue": "丸亀",
+      "race_id": "202612281602",
+      "venue": "児島",
       "number": 2,
-      "title": "一般",
-      "deadline": "2026-12-27 15:44:00",
+      "title": "予選",
+      "deadline": "2026-12-28 11:11:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271503",
-      "venue": "丸亀",
+      "race_id": "202612281603",
+      "venue": "児島",
       "number": 3,
-      "title": "一般",
-      "deadline": "2026-12-27 16:11:00",
+      "title": "予選",
+      "deadline": "2026-12-28 11:41:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271504",
-      "venue": "丸亀",
+      "race_id": "202612281604",
+      "venue": "児島",
       "number": 4,
-      "title": "一般",
-      "deadline": "2026-12-27 16:40:00",
+      "title": "予選",
+      "deadline": "2026-12-28 12:09:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271505",
-      "venue": "丸亀",
+      "race_id": "202612281605",
+      "venue": "児島",
       "number": 5,
-      "title": "一般",
-      "deadline": "2026-12-27 17:06:00",
+      "title": "予選",
+      "deadline": "2026-12-28 12:38:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271506",
-      "venue": "丸亀",
+      "race_id": "202612281606",
+      "venue": "児島",
       "number": 6,
-      "title": "かけうどん6",
-      "deadline": "2026-12-27 17:32:00",
+      "title": "予選",
+      "deadline": "2026-12-28 13:06:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271507",
-      "venue": "丸亀",
+      "race_id": "202612281607",
+      "venue": "児島",
       "number": 7,
-      "title": "ざるうどん7",
-      "deadline": "2026-12-27 17:58:00",
+      "title": "予選",
+      "deadline": "2026-12-28 13:39:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271508",
-      "venue": "丸亀",
+      "race_id": "202612281608",
+      "venue": "児島",
       "number": 8,
-      "title": "釜揚げ8",
-      "deadline": "2026-12-27 18:28:00",
+      "title": "予選",
+      "deadline": "2026-12-28 14:06:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
       "result": false,
       "canceled": false,
@@ -2960,11 +1869,11 @@
       "issues": []
     },
     {
-      "race_id": "202612271509",
-      "venue": "丸亀",
+      "race_id": "202612281609",
+      "venue": "児島",
       "number": 9,
-      "title": "まるがめ選抜",
-      "deadline": "2026-12-27 18:58:00",
+      "title": "予選",
+      "deadline": "2026-12-28 14:34:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -2975,11 +1884,11 @@
       "issues": []
     },
     {
-      "race_id": "202612271510",
-      "venue": "丸亀",
+      "race_id": "202612281610",
+      "venue": "児島",
       "number": 10,
-      "title": "特別選抜戦",
-      "deadline": "2026-12-27 19:29:00",
+      "title": "予選",
+      "deadline": "2026-12-28 15:09:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -2990,11 +1899,11 @@
       "issues": []
     },
     {
-      "race_id": "202612271511",
-      "venue": "丸亀",
+      "race_id": "202612281611",
+      "venue": "児島",
       "number": 11,
-      "title": "特別選抜戦",
-      "deadline": "2026-12-27 20:02:00",
+      "title": "鷲羽選抜",
+      "deadline": "2026-12-28 15:40:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3005,11 +1914,11 @@
       "issues": []
     },
     {
-      "race_id": "202612271512",
-      "venue": "丸亀",
+      "race_id": "202612281612",
+      "venue": "児島",
       "number": 12,
-      "title": "優勝戦",
-      "deadline": "2026-12-27 20:34:00",
+      "title": "ドリーム戦",
+      "deadline": "2026-12-28 16:19:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3020,538 +1929,476 @@
       "issues": []
     },
     {
-      "race_id": "202612271701",
+      "race_id": "202612281701",
       "venue": "宮島",
       "number": 1,
       "title": "ファーストB",
-      "deadline": "2026-12-27 10:17:00",
+      "deadline": "2026-12-28 10:12:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271702",
+      "race_id": "202612281702",
       "venue": "宮島",
       "number": 2,
       "title": "一般戦",
-      "deadline": "2026-12-27 10:44:00",
+      "deadline": "2026-12-28 10:36:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271703",
+      "race_id": "202612281703",
       "venue": "宮島",
       "number": 3,
       "title": "一般戦",
-      "deadline": "2026-12-27 11:10:00",
+      "deadline": "2026-12-28 11:06:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271704",
+      "race_id": "202612281704",
       "venue": "宮島",
       "number": 4,
       "title": "一般戦",
-      "deadline": "2026-12-27 11:34:00",
+      "deadline": "2026-12-28 11:31:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271705",
+      "race_id": "202612281705",
       "venue": "宮島",
       "number": 5,
       "title": "一般戦",
-      "deadline": "2026-12-27 12:04:00",
+      "deadline": "2026-12-28 12:00:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271706",
+      "race_id": "202612281706",
       "venue": "宮島",
       "number": 6,
       "title": "ランチタイム",
-      "deadline": "2026-12-27 12:37:00",
+      "deadline": "2026-12-28 12:24:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271707",
+      "race_id": "202612281707",
       "venue": "宮島",
       "number": 7,
       "title": "一般戦",
-      "deadline": "2026-12-27 13:05:00",
+      "deadline": "2026-12-28 12:52:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271708",
+      "race_id": "202612281708",
       "venue": "宮島",
       "number": 8,
       "title": "一般戦",
-      "deadline": "2026-12-27 13:31:00",
+      "deadline": "2026-12-28 13:24:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271709",
+      "race_id": "202612281709",
       "venue": "宮島",
       "number": 9,
-      "title": "一般戦",
-      "deadline": "2026-12-27 14:00:00",
+      "title": "一般特選",
+      "deadline": "2026-12-28 13:49:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271710",
+      "race_id": "202612281710",
       "venue": "宮島",
       "number": 10,
-      "title": "準優勝戦",
-      "deadline": "2026-12-27 14:27:00",
+      "title": "選抜戦",
+      "deadline": "2026-12-28 14:16:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271711",
+      "race_id": "202612281711",
       "venue": "宮島",
       "number": 11,
-      "title": "準優勝戦",
-      "deadline": "2026-12-27 14:58:00",
+      "title": "選抜戦",
+      "deadline": "2026-12-28 14:44:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271712",
+      "race_id": "202612281712",
       "venue": "宮島",
       "number": 12,
-      "title": "準優勝戦",
-      "deadline": "2026-12-27 15:28:00",
+      "title": "優勝戦",
+      "deadline": "2026-12-28 15:32:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271801",
+      "race_id": "202612281801",
       "venue": "徳山",
       "number": 1,
       "title": "朝トク一般",
-      "deadline": "2026-12-27 08:35:00",
+      "deadline": "2026-12-28 08:43:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271802",
+      "race_id": "202612281802",
       "venue": "徳山",
       "number": 2,
       "title": "狙いトク一般",
-      "deadline": "2026-12-27 09:01:00",
+      "deadline": "2026-12-28 09:09:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271803",
+      "race_id": "202612281803",
       "venue": "徳山",
       "number": 3,
       "title": "決めトク一般",
-      "deadline": "2026-12-27 09:27:00",
+      "deadline": "2026-12-28 09:35:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271804",
+      "race_id": "202612281804",
       "venue": "徳山",
       "number": 4,
       "title": "ガチトク一般",
-      "deadline": "2026-12-27 09:53:00",
+      "deadline": "2026-12-28 10:01:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271805",
+      "race_id": "202612281805",
       "venue": "徳山",
       "number": 5,
       "title": "一般",
-      "deadline": "2026-12-27 10:21:00",
+      "deadline": "2026-12-28 10:29:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271806",
+      "race_id": "202612281806",
       "venue": "徳山",
       "number": 6,
       "title": "一般",
-      "deadline": "2026-12-27 10:50:00",
+      "deadline": "2026-12-28 11:01:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271807",
+      "race_id": "202612281807",
       "venue": "徳山",
       "number": 7,
       "title": "一般",
-      "deadline": "2026-12-27 11:22:00",
+      "deadline": "2026-12-28 11:33:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271808",
+      "race_id": "202612281808",
       "venue": "徳山",
       "number": 8,
       "title": "一般",
-      "deadline": "2026-12-27 11:54:00",
+      "deadline": "2026-12-28 12:04:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271809",
+      "race_id": "202612281809",
       "venue": "徳山",
       "number": 9,
-      "title": "推しトク一般",
-      "deadline": "2026-12-27 12:26:00",
+      "title": "推しトク特選",
+      "deadline": "2026-12-28 12:36:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271810",
+      "race_id": "202612281810",
       "venue": "徳山",
       "number": 10,
-      "title": "準優勝戦",
-      "deadline": "2026-12-27 12:58:00",
+      "title": "のんた選抜",
+      "deadline": "2026-12-28 13:08:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271811",
+      "race_id": "202612281811",
       "venue": "徳山",
       "number": 11,
-      "title": "準優勝戦",
-      "deadline": "2026-12-27 13:33:00",
+      "title": "それっちゃ選抜",
+      "deadline": "2026-12-28 13:43:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612271812",
+      "race_id": "202612281812",
       "venue": "徳山",
       "number": 12,
-      "title": "準優勝戦",
-      "deadline": "2026-12-27 14:13:00",
+      "title": "優勝戦",
+      "deadline": "2026-12-28 14:18:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272001",
+      "race_id": "202612282001",
       "venue": "若松",
       "number": 1,
       "title": "予選",
-      "deadline": "2026-12-27 15:15:00",
+      "deadline": "2026-12-28 15:25:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272002",
+      "race_id": "202612282002",
       "venue": "若松",
       "number": 2,
       "title": "予選",
-      "deadline": "2026-12-27 15:51:00",
+      "deadline": "2026-12-28 15:51:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272003",
+      "race_id": "202612282003",
       "venue": "若松",
       "number": 3,
       "title": "予選",
-      "deadline": "2026-12-27 16:20:00",
+      "deadline": "2026-12-28 16:24:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272004",
+      "race_id": "202612282004",
       "venue": "若松",
       "number": 4,
       "title": "予選",
-      "deadline": "2026-12-27 16:56:00",
+      "deadline": "2026-12-28 16:55:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272005",
+      "race_id": "202612282005",
       "venue": "若松",
       "number": 5,
       "title": "進入固定戦隊",
-      "deadline": "2026-12-27 17:22:00",
+      "deadline": "2026-12-28 17:22:00",
       "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612272006",
-      "venue": "若松",
-      "number": 6,
-      "title": "予選",
-      "deadline": "2026-12-27 17:47:00",
-      "entries": 6,
-      "preview": 6,
-      "odds": 0,
-      "result": true,
-      "canceled": false,
-      "absent_lanes": [],
-      "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
-    },
-    {
-      "race_id": "202612272007",
-      "venue": "若松",
-      "number": 7,
-      "title": "予選",
-      "deadline": "2026-12-27 18:16:00",
-      "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272008",
+      "race_id": "202612282006",
+      "venue": "若松",
+      "number": 6,
+      "title": "予選",
+      "deadline": "2026-12-28 17:51:00",
+      "entries": 6,
+      "preview": 0,
+      "odds": 0,
+      "result": false,
+      "canceled": false,
+      "absent_lanes": [],
+      "eligible_combinations": 120,
+      "issues": []
+    },
+    {
+      "race_id": "202612282007",
+      "venue": "若松",
+      "number": 7,
+      "title": "予選",
+      "deadline": "2026-12-28 18:18:00",
+      "entries": 6,
+      "preview": 0,
+      "odds": 0,
+      "result": false,
+      "canceled": false,
+      "absent_lanes": [],
+      "eligible_combinations": 120,
+      "issues": []
+    },
+    {
+      "race_id": "202612282008",
       "venue": "若松",
       "number": 8,
       "title": "エイトビート",
-      "deadline": "2026-12-27 18:46:00",
+      "deadline": "2026-12-28 18:46:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3562,11 +2409,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272009",
+      "race_id": "202612282009",
       "venue": "若松",
       "number": 9,
       "title": "予選",
-      "deadline": "2026-12-27 19:16:00",
+      "deadline": "2026-12-28 19:16:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3577,11 +2424,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272010",
+      "race_id": "202612282010",
       "venue": "若松",
       "number": 10,
       "title": "予選特賞",
-      "deadline": "2026-12-27 19:49:00",
+      "deadline": "2026-12-28 19:48:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3592,11 +2439,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272011",
+      "race_id": "202612282011",
       "venue": "若松",
       "number": 11,
       "title": "予選特選",
-      "deadline": "2026-12-27 20:17:00",
+      "deadline": "2026-12-28 20:16:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3607,11 +2454,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272012",
+      "race_id": "202612282012",
       "venue": "若松",
       "number": 12,
-      "title": "ドリーム戦",
-      "deadline": "2026-12-27 20:45:00",
+      "title": "予選特選",
+      "deadline": "2026-12-28 20:45:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3622,334 +2469,296 @@
       "issues": []
     },
     {
-      "race_id": "202612272201",
+      "race_id": "202612282201",
       "venue": "福岡",
       "number": 1,
       "title": "カタメン1予選",
-      "deadline": "2026-12-27 10:54:00",
+      "deadline": "2026-12-28 10:48:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272202",
+      "race_id": "202612282202",
       "venue": "福岡",
       "number": 2,
       "title": "予選",
-      "deadline": "2026-12-27 11:20:00",
+      "deadline": "2026-12-28 11:15:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272203",
+      "race_id": "202612282203",
       "venue": "福岡",
       "number": 3,
       "title": "カタメン3予選",
-      "deadline": "2026-12-27 11:48:00",
+      "deadline": "2026-12-28 11:44:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272204",
+      "race_id": "202612282204",
       "venue": "福岡",
       "number": 4,
       "title": "予選",
-      "deadline": "2026-12-27 12:15:00",
+      "deadline": "2026-12-28 12:15:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272205",
+      "race_id": "202612282205",
       "venue": "福岡",
       "number": 5,
       "title": "予選",
-      "deadline": "2026-12-27 12:45:00",
+      "deadline": "2026-12-28 12:44:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272206",
+      "race_id": "202612282206",
       "venue": "福岡",
       "number": 6,
       "title": "予選",
-      "deadline": "2026-12-27 13:18:00",
+      "deadline": "2026-12-28 13:14:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272207",
+      "race_id": "202612282207",
       "venue": "福岡",
       "number": 7,
       "title": "予選",
-      "deadline": "2026-12-27 13:45:00",
+      "deadline": "2026-12-28 13:46:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272208",
+      "race_id": "202612282208",
       "venue": "福岡",
       "number": 8,
       "title": "予選",
-      "deadline": "2026-12-27 14:15:00",
+      "deadline": "2026-12-28 14:14:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272209",
+      "race_id": "202612282209",
       "venue": "福岡",
       "number": 9,
       "title": "予選特賞",
-      "deadline": "2026-12-27 14:44:00",
+      "deadline": "2026-12-28 14:48:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272210",
+      "race_id": "202612282210",
       "venue": "福岡",
       "number": 10,
       "title": "予選特賞",
-      "deadline": "2026-12-27 15:13:00",
+      "deadline": "2026-12-28 15:14:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272211",
+      "race_id": "202612282211",
       "venue": "福岡",
       "number": 11,
       "title": "予選特選",
-      "deadline": "2026-12-27 15:53:00",
+      "deadline": "2026-12-28 15:49:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272212",
+      "race_id": "202612282212",
       "venue": "福岡",
       "number": 12,
       "title": "福岡選抜",
-      "deadline": "2026-12-27 16:22:00",
+      "deadline": "2026-12-28 16:30:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272401",
+      "race_id": "202612282401",
       "venue": "大村",
       "number": 1,
-      "title": "予選",
-      "deadline": "2026-12-27 15:17:00",
+      "title": "一般",
+      "deadline": "2026-12-28 15:17:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272402",
+      "race_id": "202612282402",
       "venue": "大村",
       "number": 2,
-      "title": "予選",
-      "deadline": "2026-12-27 15:40:00",
+      "title": "一般",
+      "deadline": "2026-12-28 15:41:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272403",
+      "race_id": "202612282403",
       "venue": "大村",
       "number": 3,
-      "title": "予選",
-      "deadline": "2026-12-27 16:24:00",
+      "title": "一般",
+      "deadline": "2026-12-28 16:16:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272404",
+      "race_id": "202612282404",
       "venue": "大村",
       "number": 4,
-      "title": "予選",
-      "deadline": "2026-12-27 16:50:00",
+      "title": "一般",
+      "deadline": "2026-12-28 16:48:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272405",
+      "race_id": "202612282405",
       "venue": "大村",
       "number": 5,
-      "title": "予選",
-      "deadline": "2026-12-27 17:16:00",
+      "title": "一般",
+      "deadline": "2026-12-28 17:15:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272406",
+      "race_id": "202612282406",
       "venue": "大村",
       "number": 6,
-      "title": "予選",
-      "deadline": "2026-12-27 17:42:00",
+      "title": "一般",
+      "deadline": "2026-12-28 17:44:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
-      "result": true,
+      "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272407",
+      "race_id": "202612282407",
       "venue": "大村",
       "number": 7,
-      "title": "予選",
-      "deadline": "2026-12-27 18:10:00",
+      "title": "一般",
+      "deadline": "2026-12-28 18:11:00",
       "entries": 6,
-      "preview": 6,
+      "preview": 0,
       "odds": 0,
       "result": false,
       "canceled": false,
       "absent_lanes": [],
       "eligible_combinations": 120,
-      "issues": [
-        "ODDS_INCOMPLETE"
-      ]
+      "issues": []
     },
     {
-      "race_id": "202612272408",
+      "race_id": "202612282408",
       "venue": "大村",
       "number": 8,
-      "title": "予選",
-      "deadline": "2026-12-27 18:40:00",
+      "title": "一般",
+      "deadline": "2026-12-28 18:39:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3960,11 +2769,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272409",
+      "race_id": "202612282409",
       "venue": "大村",
       "number": 9,
-      "title": "予選特賞",
-      "deadline": "2026-12-27 19:10:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 19:09:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3975,11 +2784,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272410",
+      "race_id": "202612282410",
       "venue": "大村",
       "number": 10,
-      "title": "予選特選",
-      "deadline": "2026-12-27 19:42:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 19:40:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -3990,11 +2799,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272411",
+      "race_id": "202612282411",
       "venue": "大村",
       "number": 11,
-      "title": "予選特選",
-      "deadline": "2026-12-27 20:12:00",
+      "title": "準優勝戦",
+      "deadline": "2026-12-28 20:10:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -4005,11 +2814,11 @@
       "issues": []
     },
     {
-      "race_id": "202612272412",
+      "race_id": "202612282412",
       "venue": "大村",
       "number": 12,
-      "title": "一般特賞",
-      "deadline": "2026-12-27 20:42:00",
+      "title": "一般",
+      "deadline": "2026-12-28 20:40:00",
       "entries": 6,
       "preview": 0,
       "odds": 0,
@@ -4024,112 +2833,112 @@
     {
       "source": "payouts",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.783890+00:00",
+      "observed_at": "2026-12-27T16:26:30.761583+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "realtime",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.786656+00:00",
+      "observed_at": "2026-12-27T16:26:30.759438+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "od3",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.776652+00:00",
+      "observed_at": "2026-12-27T16:26:30.763030+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "tokuten_hayami",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.782131+00:00",
+      "observed_at": "2026-12-27T16:26:30.735530+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "original_exhibition",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.771837+00:00",
+      "observed_at": "2026-12-27T16:26:30.669235+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "sui",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.764098+00:00",
+      "observed_at": "2026-12-27T16:26:30.672660+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "stt",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.762355+00:00",
+      "observed_at": "2026-12-27T16:26:30.670116+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "tkz",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.760727+00:00",
+      "observed_at": "2026-12-27T16:26:30.643748+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "motor_history",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.765765+00:00",
+      "observed_at": "2026-12-27T16:26:30.579944+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "motor_stats",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.751079+00:00",
+      "observed_at": "2026-12-27T16:26:30.577550+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "recent_local",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.751583+00:00",
+      "observed_at": "2026-12-27T16:26:30.579590+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "recent_national",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.750922+00:00",
+      "observed_at": "2026-12-27T16:26:30.552430+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "waku10",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.721947+00:00",
+      "observed_at": "2026-12-27T16:26:30.486600+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "race_cards",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.718117+00:00",
+      "observed_at": "2026-12-27T16:26:30.484748+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "title",
       "status": 404,
-      "observed_at": "2026-12-27T09:20:56.725016+00:00",
+      "observed_at": "2026-12-27T16:26:30.487656+00:00",
       "error": "HTTP Error 404: Not Found",
       "normalized": 0
     },
     {
       "source": "openapi",
       "status": 200,
-      "observed_at": "2026-12-27T09:20:56.730046+00:00",
+      "observed_at": "2026-12-27T16:26:30.456534+00:00",
       "error": null,
       "normalized": 1
     }
